@@ -52,3 +52,11 @@ Scripting is very easy to add to your game. All you need to do is simply create 
 # Script Config
 
 The [ScriptManager](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html) class contains a Config object from the [WrathUtils Library](http://github.com/epictaco/wrathutils)(JavaDocs can be located [here](http://epictaco.github.io/WrathUtils)) that contains a few options for loading, compiling and executing scripts. 
+
+The script file is located in the 'etc/configs' directory and the Config object linked to scripting can be retrieved using the [getScriptConfig() method](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#getScriptConfig--).
+
+There are currently only two options in the configuration (values are default in this list):
+* AutoLoadFromDirectory: true
+* AutoLoadDirectory: etc/scripts/autoexec
+
+When 'AutoLoadFromDirectory' is 'true', the ScriptManager will load all scripts corresponding to it's set file extension from a configurable directory, as defined by the 'AutoLoadDirectory' option.
