@@ -2,11 +2,11 @@
 * [Scripting API](https://github.com/EpicTaco/WrathEngine/wiki/Scripting#scripting-api)
 * [|--->General Scripting API](https://github.com/EpicTaco/WrathEngine/wiki/Scripting#general-scripting-api)
 * [|------>The parentObject Variable](https://github.com/EpicTaco/WrathEngine/wiki/Scripting#the-parentobject-variable)
-* [Loading Scripts]()
-* [Launching with Python]()
-* [How to make scripts]()
-* [Allowing Scripting in your Game]()
-* [Script Config]()
+* [Loading Scripts](https://github.com/EpicTaco/WrathEngine/wiki/Scripting#loading-scripts)
+* [Launching with Python](https://github.com/EpicTaco/WrathEngine/wiki/Scripting#launching-with-python)
+* [How to make scripts](https://github.com/EpicTaco/WrathEngine/wiki/Scripting#how-to-make-scripts)
+* [Allowing Scripting in your Game](https://github.com/EpicTaco/WrathEngine/wiki/Scripting#allowing-scripting-in-your-game)
+* [Script Config](https://github.com/EpicTaco/WrathEngine/wiki/Scripting#script-config)
       
 # Scripting API
 
