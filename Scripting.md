@@ -29,7 +29,7 @@ Scripts are very easy to make in this engine! There is already [an example](http
 
 # Allowing Scripting in your Game
 
-Scripting is very easy to add to your game. All you need to do is simply create a new instance of a ScriptManager in your program. Make sure the parentObject argument is a subclass of the Game class! (This will be updated soon!). For example:
+Scripting is very easy to add to your game. All you need to do is simply create a new instance of a ScriptManager in your program. Make sure the parentObject argument is a subclass of the Game class! For example:
 > PythonScriptManager manager = new PythonScriptManager(myGame);
 
 # Script Config
