@@ -56,7 +56,7 @@ If you are writing scripts in Python, refer to [[Python Scripting]]. If you are 
 Scripting is very easy to add to your game. All you need to do is simply create a new instance of a [ScriptManager](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html) in your program. Make sure the parentObject argument is a subclass of the Game class! For example:
 > PythonScriptManager manager = new PythonScriptManager(myGame);
 
-Also note that you do not need to worry about calling the [close() method](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#close--) for the manager, as this is automatically done by the [Game class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html) on the [stopImpl() method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html#stopImpl--)
+Also note that you do not need to worry about calling the [close() method](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#close--) for the manager, as this is automatically done by the [Game class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html) on the [stop() method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html#stop--)
 
 # Script Config
 
