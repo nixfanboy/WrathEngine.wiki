@@ -1,3 +1,5 @@
+Note that all code example on this page are in the Java programming language. For Python examples, refer to the [[Python Scripting]] page.
+
 # Table of Contents
 * [Scripting API](https://github.com/EpicTaco/WrathEngine/wiki/Scripting#scripting-api)
 * [|--->General Scripting API](https://github.com/EpicTaco/WrathEngine/wiki/Scripting#general-scripting-api)
@@ -14,7 +16,7 @@ Wrath Engine comes with an intuitive and powerful Scripting API that supports an
 
 ## General Scripting API
 
-If another scripting language besides Python is to be used with the engine, the Scripting API must be utilized by extending the wrath.common.scripts.ScriptManager (refer to the [JavaDocs](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html)) and overriding **at least** [compileScript(Script)](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#compileScript-wrath.common.scripts.Script-) and the [executeObject(Object, boolean)](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#executeObject-java.lang.Object-boolean-) methods and execute code with the given information accordingly. To see a good example, refer to the built-in [PythonScriptManager](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/common/scripts/PythonScriptManager.java). Do note that the Object argument in [executeObject(Object, boolean)](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#executeObject-java.lang.Object-boolean-) and the return Object in [compileScript(Script)](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#compileScript-wrath.common.scripts.Script-) can be a String of script-code!
+If another scripting language besides Python is to be used with the engine, the Scripting API must be utilized by extending the wrath.common.scripts.ScriptManager (refer to the [JavaDocs](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html)) and overriding **at least** [compileScript(Script)](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#compileScript-wrath.common.scripts.Script-) and the [executeObject(Object, boolean)](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#executeObject-java.lang.Object-boolean-) methods and execute code with the given information accordingly. To see a good example, refer to the built-in [PythonScriptManager](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/common/scripts/PythonScriptManager.java). Do note that the Object argument in [executeObject(Object, boolean)](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#executeObject-java.lang.Object-boolean-) and the return Object in [compileScript(Script)](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#compileScript-wrath.common.scripts.Script-) can be a String of script-code if the scripting language does not compile objects!
 
 ### The parentObject variable
 
@@ -23,6 +25,13 @@ It is important that scripts have a way of accessing the current java game insta
 # Loading scripts
 
 There are two ways of loading and executing scripts in the game engine. The easiest way is to drop script files into the 'etc/scripts/autoexec' directory in the engine's file system (assuming the proper [ScriptManager](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html) has been loaded into the instance), or scripts can be loaded and executed with more control using the [loadScript(File, boolean, boolean)](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#loadScript-java.io.File-boolean-boolean-) method in the [ScriptManager class](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html).
+An Example of a script being loaded and executed with a [PythonScriptManager](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/PythonScriptManager.html):
+
+> PythonScriptManager mgr = new PythonScriptManager(myGame);
+
+> Script script = mgr.loadScript(new File("etc/scripts/myscript.py"), true, false);
+
+> script.execute();
 
 # Launching with Python
 
@@ -37,7 +46,9 @@ Scripts are very easy to make in this engine! There is already [an example](http
 
 # Allowing Scripting in your Game
 
-Scripting is very easy to add to your game. All you need to do is simply create a new instance of a ScriptManager in your program. Make sure the parentObject argument is a subclass of the Game class! For example:
+Scripting is very easy to add to your game. All you need to do is simply create a new instance of a [ScriptManager](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html) in your program. Make sure the parentObject argument is a subclass of the Game class! For example:
 > PythonScriptManager manager = new PythonScriptManager(myGame);
 
 # Script Config
+
+The [ScriptManager](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html) class contains a Config object from the [WrathUtils Library](http://github.com/epictaco/wrathutils)(JavaDocs can be located [here](http://epictaco.github.io/WrathUtils)) that contains a few options for loading, compiling and executing scripts. 
