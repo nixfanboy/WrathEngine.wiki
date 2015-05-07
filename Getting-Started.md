@@ -1,3 +1,5 @@
+# Table of Contents
+
 # Picking a language
 
 # Using Java
