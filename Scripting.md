@@ -25,7 +25,7 @@ Example: [PythonScriptManager.java](https://github.com/EpicTaco/WrathEngine/blob
 It is important that scripts have a way of accessing the current java game instance. In order to do this, a global variable named 'parentObject' is set to the object that extends the [Game Class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html) in the script's global environment. An example of setting up this variable in Python is available in the [initscript example](https://github.com/EpicTaco/WrathEngine/blob/master/assets/initscript.py). Do note that the 'parentObject' variable **MUST** be a subclass of the [Game Class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html).
 
 Examples:
-* [initscript.py, Line 56](https://github.com/EpicTaco/WrathEngine/blob/master/assets/initscript.py#L56)
+* [initscript.py, Line 56](https://github.com/EpicTaco/WrathEngine/blob/master/etc/scripts/autoexec/inputhandler.py#L56)
 * [CustomGame.java, Line 51 (this keyword in constructor)](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/test/client/CustomGame.java#L51)
 
 # Loading scripts
@@ -47,7 +47,7 @@ One of the rather 'cool' features of the Wrath Engine is its ability to launch t
 For more information on the initialization of the engine, visit [[Program Initialization]].
 
 Examples:
-* [initscript.py](https://github.com/EpicTaco/WrathEngine/blob/master/assets/initscript.py)
+* [initscript.py](https://github.com/EpicTaco/WrathEngine/blob/master/etc/scripts/autoexec/inputhandler.py)
 * [init file](https://github.com/EpicTaco/WrathEngine/blob/master/assets/init)
 
 # How to make scripts
@@ -61,7 +61,9 @@ There are two possible pre-defined global variables:
 
 If you are writing scripts in Python, refer to [[Python Scripting]]. If you are using any other language, the concepts should still remain the same. If you are having issues with a scripting language not natively supported by the engine (Python is the only one natively supported), contact the developer of the ScriptManager responsible for loading scripts of said language. If all else fails, you can contact me (the engine developer) via [Steam](http://steamcommunity.com/id/xEpicTaco) and I will attempt to help.
 
-Example: [inputhandler.py](https://github.com/EpicTaco/WrathEngine/blob/master/etc/scripts/autoexec/inputhandler.py)
+Examples:
+* [inputhandler.py](https://github.com/EpicTaco/WrathEngine/blob/master/etc/scripts/autoexec/inputhandler.py)
+* [initscript.py](https://github.com/EpicTaco/WrathEngine/tree/master/assets/initscript.py)
 
 # Allowing Scripting in your Game
 
