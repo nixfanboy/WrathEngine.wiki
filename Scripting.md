@@ -46,13 +46,17 @@ Scripts are very easy to make in this engine! There is already [an example](http
 
 There are two possible pre-defined global variables:
 
-* parentObject - The primary object of the application. In this case, a Game object. This is always present.
+* parentObject - The primary object of the application. In this case, a Game object. This is always present unless the engine was launched in 'Python initscript' mode, in which case this variable MUST be assigned before loading other scripts. Refer to [Launching with Python](https://github.com/EpicTaco/WrathEngine/wiki/Scripting#launching-with-python).
 * scriptsManager - The ScriptManager class that loaded said script. This is always present.
+
+If you are writing scripts in Python, refer to [[Python Scripting]]. If you are using any other language, the concepts should still remain the same. If you are having issues with a scripting language not natively supported by the engine (Python is the only one natively supported), contact the developer of the ScriptManager responsible for loading scripts of said language. If all else fails, you can contact me (the engine developer) via [Steam](http://steamcommunity.com/id/xEpicTaco) and I will attempt to help.
 
 # Allowing Scripting in your Game
 
 Scripting is very easy to add to your game. All you need to do is simply create a new instance of a [ScriptManager](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html) in your program. Make sure the parentObject argument is a subclass of the Game class! For example:
 > PythonScriptManager manager = new PythonScriptManager(myGame);
+
+Also note that you do not need to worry about calling the [close() method](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#close--) for the manager, as this is automatically done by the [Game class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html) on the [stopImpl() method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html#stopImpl--)
 
 # Script Config
 
@@ -60,8 +64,9 @@ The [ScriptManager](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/s
 
 The script file is located in the 'etc/configs' directory and the Config object linked to scripting can be retrieved using the [getScriptConfig() method](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#getScriptConfig--).
 
-There are currently only two options in the configuration (values are default in this list):
+There are currently only three options in the configuration (values are default in this list):
 * AutoLoadFromDirectory: true
 * AutoLoadDirectory: etc/scripts/autoexec
+* AssignParentObject: true
 
-When 'AutoLoadFromDirectory' is 'true', the ScriptManager will load all scripts corresponding to it's set file extension from a configurable directory, as defined by the 'AutoLoadDirectory' option.
+When 'AutoLoadFromDirectory' is 'true', the ScriptManager will load all scripts corresponding to it's set file extension from a configurable directory, as defined by the 'AutoLoadDirectory' option. It is recommended that you DO NOT change 'AssignParentObject' to 'false', as this option is automatically handled by the engine and changing it would cause issues with script code.
