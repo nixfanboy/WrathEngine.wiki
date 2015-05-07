@@ -6,7 +6,7 @@
 * [Launching with Python]()
 * [How to make scripts]()
 * [Allowing Scripting in your Game]()
-* [[Scripting#Script Config]]
+* [Script Config]()
       
 # Scripting API
 
