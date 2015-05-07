@@ -12,7 +12,7 @@ It is important that scripts have a way of accessing the current java game insta
 
 # Loading scripts
 
-There are two ways of loading and executing scripts in the game engine. The easiest way is to drop script files into the 'etc/scripts/autoexec' directory in the engine's file system (assuming the proper [ScriptManager](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html) has been loaded into the instance), or scripts can be loaded and executed with more control using the [ScriptManager class](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html).
+There are two ways of loading and executing scripts in the game engine. The easiest way is to drop script files into the 'etc/scripts/autoexec' directory in the engine's file system (assuming the proper [ScriptManager](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html) has been loaded into the instance), or scripts can be loaded and executed with more control using the [loadScript(File, boolean, boolean)](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#loadScript-java.io.File-boolean-boolean-) method in the [ScriptManager class](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html).
 
 # Launching with Python
 
@@ -23,4 +23,11 @@ For more information on the initialization of the engine, visit [[Program Initia
 
 # How to make scripts
 
-This part of this page is current under construction! Please refer back to this at a later time. If you would like to contribute, please refer to [the project's page](http://epictaco.github.io/WrathEngine).
+Scripts are very easy to make in this engine! There is already [an example](https://github.com/EpicTaco/WrathEngine/blob/master/etc/scripts/autoexec/inputhandler.py) in the source code, but it will be explained in a little more detail here.
+
+# Allowing Scripting in your Game
+
+Scripting is very easy to add to your game. All you need to do is simply create a new instance of a ScriptManager in your program. Make sure the parentObject argument is a subclass of the Game class! (This will be updated soon!). For example:
+> PythonScriptManager manager = new PythonScriptManager(myGame);
+
+# Script Config
