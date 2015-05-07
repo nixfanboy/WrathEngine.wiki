@@ -1,0 +1,26 @@
+# Scripting API
+
+Wrath Engine comes with an intuitive and powerful Scripting API that supports any scripting language (as long as a module is developed for said language). Wrath Engine does, however, support Python right out of the box using the powerful [Jython Library](http://jython.org).
+
+## General Scripting API
+
+If another scripting language besides Python is to be used with the engine, the Scripting API must be utilized by extending the wrath.common.scripts.ScriptManager (refer to the [JavaDocs](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html)) and overriding **at least** [compileScript(Script)](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#compileScript-wrath.common.scripts.Script-) and the [executeObject(Object, boolean)](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#executeObject-java.lang.Object-boolean-) methods and execute code with the given information accordingly. To see a good example, refer to the built-in [PythonScriptManager](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/common/scripts/PythonScriptManager.java). Do note that the Object argument in [executeObject(Object, boolean)](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#executeObject-java.lang.Object-boolean-) and the return Object in [compileScript(Script)](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#compileScript-wrath.common.scripts.Script-) can be a String of script-code!
+
+### The parentObject variable
+
+It is important that scripts have a way of accessing the current java game instance. In order to do this, a global variable named 'parentObject' is set to the object that extends the [Game Class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html) in the script's global environment. An example of setting up this variable in Python is available in the [initscript example](https://github.com/EpicTaco/WrathEngine/blob/master/initscript). Do note that the 'parentObject' variable **MUST** be a subclass of the [Game Class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html).
+
+# Loading scripts
+
+There are two ways of loading and executing scripts in the game engine. The easiest way is to drop script files into the 'etc/scripts/autoexec' directory in the engine's file system (assuming the proper [ScriptManager](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html) has been loaded into the instance), or scripts can be loaded and executed with more control using the [ScriptManager class](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html).
+
+# Launching with Python
+
+One of the rather 'cool' features of the Wrath Engine is its ability to launch the game in multiple ways without programming in anything additional. As of right now, only two modes are supported: Launching with a user-defined Java class (More information on that in [[Getting Started]]) or launching with the 'initscript' Python script. By Default, the engine is set to launch the game using the 'initscript' Python script (located in the root folder of the engine with **no file extension**) as an entry-point. [An example script is provided in the source code](https://github.com/EpicTaco/WrathEngine/blob/master/initscript) for this situation. In order to launch in 'Python initscript' mode, ensure that the first line of the 'assets/init' file reads:
+> wrath.client.PythonEntryObject
+
+For more information on the initialization of the engine, visit [[Program Initialization]].
+
+# How to make scripts
+
+This part of this page is current under construction! Please refer back to this at a later time. If you would like to contribute, please refer to [the project's page](http://epictaco.github.io/WrathEngine).
