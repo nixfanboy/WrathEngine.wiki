@@ -2,9 +2,9 @@ This page features a class not included with the engine, but instead in the [Wra
 
 # Table of Contents
 
-* [About the Config class]()
-* [File Format]()
-* [Config Options and Defaults]()
+* [About the Config class](https://github.com/EpicTaco/WrathEngine/wiki/Game-Config#about-the-config-class)
+* [File Format](https://github.com/EpicTaco/WrathEngine/wiki/Game-Config#about-the-config-class)
+* [Config Options and Defaults](https://github.com/EpicTaco/WrathEngine/wiki/Game-Config#about-the-config-class)
 
 # About the Config class
 
