@@ -1,5 +1,7 @@
 # Table of Contents
-
+`Scripting API
+   |- General Scripting API
+      `
 # Scripting API
 
 Wrath Engine comes with an intuitive and powerful Scripting API that supports any scripting language (as long as a module is developed for said language). Wrath Engine does, however, support Python right out of the box using the powerful [Jython Library](http://jython.org).
