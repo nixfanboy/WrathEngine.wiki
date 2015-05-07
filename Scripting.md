@@ -25,7 +25,7 @@ Example: [PythonScriptManager.java](https://github.com/EpicTaco/WrathEngine/blob
 It is important that scripts have a way of accessing the current java game instance. In order to do this, a global variable named 'parentObject' is set to the object that extends the [Game Class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html) in the script's global environment. An example of setting up this variable in Python is available in the [initscript example](https://github.com/EpicTaco/WrathEngine/blob/master/assets/initscript.py). Do note that the 'parentObject' variable **MUST** be a subclass of the [Game Class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html).
 
 Examples:
-* [initscript.py, Line 56](https://github.com/EpicTaco/WrathEngine/blob/master/etc/scripts/autoexec/inputhandler.py#L56)
+* [initscript.py, Line 56](https://github.com/EpicTaco/WrathEngine/blob/master/assets/initscript.py#L56)
 * [CustomGame.java, Line 51 (this keyword in constructor)](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/test/client/CustomGame.java#L51)
 
 # Loading scripts
@@ -47,7 +47,7 @@ One of the rather 'cool' features of the Wrath Engine is its ability to launch t
 For more information on the initialization of the engine, visit [[Program Initialization]].
 
 Examples:
-* [initscript.py](https://github.com/EpicTaco/WrathEngine/blob/master/etc/scripts/autoexec/inputhandler.py)
+* [initscript.py](https://github.com/EpicTaco/WrathEngine/blob/master/assets/initscript.py)
 * [init file](https://github.com/EpicTaco/WrathEngine/blob/master/assets/init)
 
 # How to make scripts
