@@ -18,9 +18,15 @@ Wrath Engine comes with an intuitive and powerful Scripting API that supports an
 
 If another scripting language besides Python is to be used with the engine, the Scripting API must be utilized by extending the wrath.common.scripts.ScriptManager (refer to the [JavaDocs](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html)) and overriding **at least** [compileScript(Script)](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#compileScript-wrath.common.scripts.Script-) and the [executeObject(Object, boolean)](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#executeObject-java.lang.Object-boolean-) methods and execute code with the given information accordingly. To see a good example, refer to the built-in [PythonScriptManager](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/common/scripts/PythonScriptManager.java). Do note that the Object argument in [executeObject(Object, boolean)](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#executeObject-java.lang.Object-boolean-) and the return Object in [compileScript(Script)](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#compileScript-wrath.common.scripts.Script-) can be a String of script-code if the scripting language does not compile objects!
 
+Example: [PythonScriptManager.java](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/common/scripts/PythonScriptManager.java)
+
 ### The parentObject variable
 
 It is important that scripts have a way of accessing the current java game instance. In order to do this, a global variable named 'parentObject' is set to the object that extends the [Game Class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html) in the script's global environment. An example of setting up this variable in Python is available in the [initscript example](https://github.com/EpicTaco/WrathEngine/blob/master/assets/initscript.py). Do note that the 'parentObject' variable **MUST** be a subclass of the [Game Class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html).
+
+Examples:
+* [initscript.py, Line 56](https://github.com/EpicTaco/WrathEngine/blob/master/assets/initscript.py#L56)
+* [CustomGame.java, Line 51 (this keyword in constructor)](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/test/client/CustomGame.java#L51)
 
 # Loading scripts
 
@@ -40,6 +46,10 @@ One of the rather 'cool' features of the Wrath Engine is its ability to launch t
 
 For more information on the initialization of the engine, visit [[Program Initialization]].
 
+Examples:
+* [initscript.py](https://github.com/EpicTaco/WrathEngine/blob/master/assets/initscript.py)
+* [init file](https://github.com/EpicTaco/WrathEngine/blob/master/assets/init)
+
 # How to make scripts
 
 Scripts are very easy to make in this engine! There is already [an example](https://github.com/EpicTaco/WrathEngine/blob/master/etc/scripts/autoexec/inputhandler.py) in the source code, but it will be explained in a little more detail here.
@@ -51,12 +61,25 @@ There are two possible pre-defined global variables:
 
 If you are writing scripts in Python, refer to [[Python Scripting]]. If you are using any other language, the concepts should still remain the same. If you are having issues with a scripting language not natively supported by the engine (Python is the only one natively supported), contact the developer of the ScriptManager responsible for loading scripts of said language. If all else fails, you can contact me (the engine developer) via [Steam](http://steamcommunity.com/id/xEpicTaco) and I will attempt to help.
 
+Example: [inputhandler.py](https://github.com/EpicTaco/WrathEngine/blob/master/etc/scripts/autoexec/inputhandler.py)
+
 # Allowing Scripting in your Game
 
 Scripting is very easy to add to your game. All you need to do is simply create a new instance of a [ScriptManager](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html) in your program. Make sure the parentObject argument is a subclass of the Game class! For example:
 > PythonScriptManager manager = new PythonScriptManager(myGame);
 
+The benefits of allowing scripting is the following:
+* More mod-able game
+* More versatile game
+* More support from community
+* Easy to write scripts quickly for hotfixes or even adding full features!
+
+There are mainly only two reasons for NOT allowing scripting in your game. First, it takes longer for your game to launch as the scripting environment has to be loaded on top of the JVM. This, however, does not appear to effect the performance of the engine in any way (though it does take slightly more memory).
+Second, it does make cheating/hacking in your game much easier. However, do not assume that disabling scripting will make your game "secure", as hack/cheat developers can still **very easily** modify the game itself or even add their own [[Java Plugins]]. The second reason is, therefore, very minor and should not affect your decision on whether or not to allow scripting in your game.
+
 Also note that you do not need to worry about calling the [close() method](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#close--) for the manager, as this is automatically done by the [Game class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html) on the [stop() method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html#stop--)
+
+Example: [CustomGame.java, Line 51](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/test/client/CustomGame.java#L51)
 
 # Script Config
 
