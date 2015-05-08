@@ -53,6 +53,8 @@ After your Event-handling class is written, we must now add an instance of it to
 
 After you have completed this, you are done! When the described events are executed, your Event Handler will execute the code you set for it!
 
+Example: [CustomGame.java](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/test/client/CustomGame.java)
+
 ### In Python
 
 # Structure
