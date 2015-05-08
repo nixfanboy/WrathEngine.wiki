@@ -24,13 +24,13 @@ This handler is not yet developed, but it will be used to receive general events
 
 Here is a list of handlers that can be used for any application (Including outside the engine!):
 * [SchedulerEventHandler](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scheduler/SchedulerEventHandler.html)
-This handler is used to receive events regarding [[The Scheduler]], such as when a task is executed.
+This handler is used to receive events regarding [[The Scheduler]], such as when a task is executed. This handler corresponds to the [Scheduler class](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scheduler/Scheduler.html).
 [Source](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/common/scheduler/SchedulerEventHandler.java)
 * [ScriptEventHandler](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptEventHandler.html)
-This handler is used to receive events regarding [[Scripting]], such as when a script is loaded, or when a script is executed.
+This handler is used to receive events regarding [[Scripting]], such as when a script is loaded, or when a script is executed. This handler corresponds to the [ScriptManager class](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html).
 [Source](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/common/scripts/ScriptEventHandler.java)
 * [WorldEventHandler](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/world/WorldEventHandler.html)
-This handler is not yet developed, but will be used to receive general [[World]] events, such as entities spawning in.
+This handler is not yet developed, but will be used to receive general [[World]] events, such as entities spawning in. This handler corresponds to the [World class](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/world/World.html).
 [Source](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/common/world/WorldEventHandler.java)
 
 # Implementing Event Handlers
