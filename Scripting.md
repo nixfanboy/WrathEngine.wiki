@@ -5,7 +5,6 @@ Note that all code example on this page are in the Java programming language. Fo
 * [|--->General Scripting API](https://github.com/EpicTaco/WrathEngine/wiki/Scripting#general-scripting-api)
 * [|------>The parentObject Variable](https://github.com/EpicTaco/WrathEngine/wiki/Scripting#the-parentobject-variable)
 * [Loading Scripts](https://github.com/EpicTaco/WrathEngine/wiki/Scripting#loading-scripts)
-* [Launching with Python](https://github.com/EpicTaco/WrathEngine/wiki/Scripting#launching-with-python)
 * [How to make scripts](https://github.com/EpicTaco/WrathEngine/wiki/Scripting#how-to-make-scripts)
 * [Allowing Scripting in your Game](https://github.com/EpicTaco/WrathEngine/wiki/Scripting#allowing-scripting-in-your-game)
 * [Script Config](https://github.com/EpicTaco/WrathEngine/wiki/Scripting#script-config)
@@ -40,7 +39,7 @@ Scripts are very easy to make in this engine! There is already [an example](http
 
 There are two possible pre-defined global variables:
 
-* parentObject - The primary object of the application. In this case, a Game object. This is always present unless the engine was launched in 'Python initscript' mode, in which case this variable MUST be assigned before loading other scripts. Refer to [Launching with Python](https://github.com/EpicTaco/WrathEngine/wiki/Scripting#launching-with-python).
+* parentObject - The primary object of the application. In this case, a Game object. This is always present unless the engine was launched in 'Python initscript' mode, in which case this variable MUST be assigned before loading other scripts. Refer to [Launching with Python](https://github.com/EpicTaco/WrathEngine/wiki/Python-Scripting#launching-with-python).
 * scriptsManager - The ScriptManager class that loaded said script. This is always present.
 
 If you are writing scripts in Python, refer to [[Python Scripting]]. If you are using any other language, the concepts should still remain the same. If you are having issues with a scripting language not natively supported by the engine (Python is the only one natively supported), contact the developer of the ScriptManager responsible for loading scripts of said language. If all else fails, you can contact me (the engine developer) via [Steam](http://steamcommunity.com/id/xEpicTaco) and I will attempt to help.
