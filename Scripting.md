@@ -31,13 +31,8 @@ Examples:
 # Loading scripts
 
 There are two ways of loading and executing scripts in the game engine. The easiest way is to drop script files into the 'etc/scripts/autoexec' directory in the engine's file system (assuming the proper [ScriptManager](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html) has been loaded into the instance), or scripts can be loaded and executed with more control using the [loadScript(File, boolean, boolean)](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#loadScript-java.io.File-boolean-boolean-) method in the [ScriptManager class](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html).
-An Example of a script being loaded and executed with a [PythonScriptManager](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/PythonScriptManager.html):
 
-> PythonScriptManager mgr = new PythonScriptManager(myGame);
-
-> Script script = mgr.loadScript(new File("etc/scripts/myscript.py"), true, false);
-
-> script.execute();
+Example: [PythonEntryObject.java](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/client/PythonEntryObject.java#L36)
 
 # Launching with Python
 
