@@ -17,7 +17,7 @@ This handler is used to receive general events regarding the client, such as whe
 This handler is used to receive general events regarding client input, such as when the cursor is moved. This is not, however, how to bind a key. For information on Input handling, visit the [[Input]] page.
 [Source](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/client/events/InputEventHandler.java)
 * [PlayerEventHandler](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/PlayerEventHandler.html)
-This handler is not yet developed, but it will be used to receive general events regarding the Player.
+This handler is not yet developed, but it will be used to receive general events regarding [[The Player]].
 [Source](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/client/events/PlayerEventHandler.java)
 
 # Common Event Handlers
@@ -30,7 +30,7 @@ This handler is used to receive events regarding [[The Scheduler]], such as when
 This handler is used to receive events regarding [[Scripting]], such as when a script is loaded, or when a script is executed.
 [Source](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/common/scripts/ScriptEventHandler.java)
 * [WorldEventHandler](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/world/WorldEventHandler.html)
-This handler is not yet developed, but will be used to receive general World events, such as entities spawning in.
+This handler is not yet developed, but will be used to receive general [[World]] events, such as entities spawning in.
 [Source](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/common/world/WorldEventHandler.java)
 
 # Implementing Event Handlers
