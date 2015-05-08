@@ -3,7 +3,9 @@
 * [Setting up the Environment](https://github.com/EpicTaco/WrathEngine/wiki/Getting-Started#setting-up-the-environment)
 * [Picking a Language](https://github.com/EpicTaco/WrathEngine/wiki/Getting-Started#setting-up-the-environment)
 * [Using Java](https://github.com/EpicTaco/WrathEngine/wiki/Getting-Started#using-java)
+* [--->Java for Game Development](https://github.com/EpicTaco/WrathEngine/wiki/Getting-Started#java-for-game-development)
 * [Using Python](https://github.com/EpicTaco/WrathEngine/wiki/Getting-Started#using-python)
+* [--->Python for Game Development](https://github.com/EpicTaco/WrathEngine/wiki/Getting-Started#python-for-game-development)
 * [Using another scripting language](https://github.com/EpicTaco/WrathEngine/wiki/Getting-Started#using-another-scripting-language)
 
 # Setting up the Environment
