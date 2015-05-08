@@ -30,7 +30,15 @@ If you decide to use Python, refer to the [Using Python](https://github.com/Epic
 
 # Using Java
 
+### Java for Game Development
+
+### Java for Modding
+
 # Using Python
+
+### Python for Game Development
+
+### Python for Modding
 
 # Using another scripting language
 
