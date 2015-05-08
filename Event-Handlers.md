@@ -44,7 +44,7 @@ Implementing event handlers is quite easy. The first step would be to make an ob
 For this example, we will be using the [GameEventHandler](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html)([Source](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/client/events/GameEventHandler.java))
 
 In Java, you must simply implement the Event Handler interface into your class, as demonstrated below:
-> public class MyEventHandlerClass implements GameEventHandler
+> public class MyEventHandlerClass implements GameEventHandler {
 
 Next, implement all of the methods defined in the interface. They do not *need* to do anything, but they **must** be present. This is demonstrated in the [CustomGame.java](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/test/client/CustomGame.java) file. As you can see in the file, the class is made to respond to the [onGameClose()](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html#onGameClose--), [onGameOpen()](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html#onGameOpen--) and [onWindowOpen()](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html#onWindowOpen--) events, but does not respond to the [onResolutionChange(int, int, int, int)](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html#onResolutionChange-int-int-int-int-) and [onTick()](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html#onTick--) events. This is perfectly acceptable!
 
@@ -87,3 +87,5 @@ After you have completed this, you are done! When the described events are execu
 Example: [initscript.py](https://github.com/EpicTaco/WrathEngine/blob/master/assets/initscript.py)
 
 # Structure
+
+This information is not necessary to implement Event Handlers, but is simply here to explain how the even system works for those who are curious. The Event System starts with the actual implementation of the Event Handlers (for example InputHandler for InputEventHandler, or Game for GameEventHandler). When a described event occurs, the "Root Event Handler" is called [(for example in the Game class)](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/client/Game.java#L617) and that handler then goes on to iterate through all of the registered handlers, where the user-written code is then executed.
