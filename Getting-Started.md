@@ -33,3 +33,5 @@ If you decide to use Python, refer to the [Using Python](https://github.com/Epic
 # Using Python
 
 # Using another scripting language
+
+**WARNING:** While I do encourage modification and addition to my engine, I can do very little in this area as far as support goes. I will help you with anything involving the engine's code, anything included with the engine or answer questions on the structure of the engine because that is what my knowledge is limited to. I have not worked with any other scripting languages in the Java environment and will not attempt to do so until the engine becomes more developed. As I said, I may not be able to help you, but [Google](http://www.google.com) certainly can! You must know what you are doing in both the Java and your scripting language's environment to be able to do this!
