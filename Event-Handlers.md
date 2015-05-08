@@ -64,4 +64,26 @@ Example: [CustomGame.java](https://github.com/EpicTaco/WrathEngine/blob/master/s
 
 ### In Python
 
+If you have not yet *at least* started to read the [[Python Scripting]] page, I would **HIGHLY** recommend that you do so.
+
+For this example, we will be using the [GameEventHandler](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html)([Source](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/client/events/GameEventHandler.java))
+
+In Python, you must first import the Event Handler you wish to implement, which is shown on the [[Python Scripting]] page. In this case, we will be importing the [GameEventHandler](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html), as demonstrated below:
+> from wrath.client.events import GameEventHandler
+
+Next, we must create a class that extends the handler and implement all of the methods in it. These methods can be found on the handler's [JavaDoc](http://epictaco.github.io/WrathEngine/javadoc/index.html).
+> class MyEventHandler(GameEventHandler):
+
+Next, implement all of the methods defined in the interface. They do not *need* to do anything, but they **must** be present. This is demonstrated in the [initscript.py](https://github.com/EpicTaco/WrathEngine/blob/master/assets/initscript.py) file. As you can see in the file, the class is made to respond to the [onGameClose()](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html#onGameClose--), [onGameOpen()](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html#onGameOpen--), [onResolutionChange(int, int, int, int)](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html#onResolutionChange-int-int-int-int-) and [onWindowOpen()](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html#onWindowOpen--) events, but does not respond to the [onTick()](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html#onTick--) event. This is perfectly acceptable!
+
+After your Event-handling class is written, we must now add an instance of it to the appropriate list of handlers so your handler can receive events from the engine! For all [Client Event Handlers](https://github.com/EpicTaco/WrathEngine/wiki/Event-Handlers#client-event-handlers), this method can be found in the [Game Event Manager](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.EventManager.html), accessible using the [getEventManager() method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html#getEventManager--) from [[The Game Class]]. Your handler can be added in either of two ways. The method used in the [initscript.py](https://github.com/EpicTaco/WrathEngine/blob/master/assets/initscript.py) file is adding an instance of the event handler in the constructor, [as shown here](https://github.com/EpicTaco/WrathEngine/blob/master/assets/initscript.py#L54). The second possible method is by retrieving the "parentObject" from the [[Scripting]] API and calling the aforementioned method through that, as demonstrated below: 
+>parentObject.getEventManager().addGameEventHandler(MyEventHandler())
+
+If you implemented an Event Handler from the [Common Event Handlers](https://github.com/EpicTaco/WrathEngine/wiki/Event-Handlers#common-event-handlers), then the 'addHandler' method would be found with the object itself. For example, the [ScriptEventHandler](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptEventHandler.html) would pair with the [ScriptManager class](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html#addScriptEventHandler-wrath.common.scripts.ScriptEventHandler-). An good example would be with [[The Scheduler]]. To add a [SchedulerEventHandler](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scheduler/SchedulerEventHandler.html) to the game's [Scheduler](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scheduler/Scheduler.html), simply invoke the [addSchedulerEventHandler(SchedulerEventHandler) method](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scheduler/Scheduler.html#addSchedulerEventHandler-wrath.common.scheduler.SchedulerEventHandler-) in the [Scheduler class](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scheduler/Scheduler.html). The scheduler can be obtained from the [Game object](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html)(in this case the parentObject) as demonstrated below:
+>parentObject.getScheduler().addSchedulerEventHandler(MySchedulerEventHandler())
+
+After you have completed this, you are done! When the described events are executed, your Event Handler will execute the code you set for it!
+
+Example: [initscript.py](https://github.com/EpicTaco/WrathEngine/blob/master/assets/initscript.py)
+
 # Structure
