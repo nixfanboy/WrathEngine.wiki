@@ -20,6 +20,8 @@ This handler is used to receive general events regarding client input, such as w
 This handler is not yet developed, but it will be used to receive general events regarding [[The Player]].
 [Source](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/client/events/PlayerEventHandler.java)
 
+All of these handlers correspond to the [Game EventManager class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.EventManager.html), which is retrieved with the [getEventManager() method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html#getEventManager--) in the [Game class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html).
+
 # Common Event Handlers
 
 Here is a list of handlers that can be used for any application (Including outside the engine!):
