@@ -35,7 +35,7 @@ This handler is not yet developed, but will be used to receive general [[World]]
 
 # Implementing Event Handlers
 
-Implementing event handlers is quite easy. The first step would be to make an object that implements/extends an Event Handler (which are all listed above) and implement all methods in the interface.
+Implementing event handlers is quite easy. The first step would be to make an object that implements/extends an Event Handler (which are all listed above) and implement all methods in the interface. Next, simply add the handler object to the list of listeners in the implementation class (which is mentioned in the JavaDocs linked above).
 
 ### In Java
 
