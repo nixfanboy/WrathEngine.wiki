@@ -1,1 +1,42 @@
 # Table of Contents
+
+* [Client Event Handlers](https://github.com/EpicTaco/WrathEngine/wiki/Event-Handlers#client-event-handlers)
+* [Common Event Handlers](https://github.com/EpicTaco/WrathEngine/wiki/Event-Handlers#common-event-handlers)
+* [Implementing Event Handlers](https://github.com/EpicTaco/WrathEngine/wiki/Event-Handlers#implementing-event-handlers)
+* [--->In Java](https://github.com/EpicTaco/WrathEngine/wiki/Event-Handlers#in-java)
+* [--->In Python](https://github.com/EpicTaco/WrathEngine/wiki/Event-Handlers#in-python)
+* [Structure](https://github.com/EpicTaco/WrathEngine/wiki/Event-Handlers#structure)
+
+# Client Event Handlers
+
+Here is a list of Event Handlers exclusively for the Game Client:
+* [GameEventHandler](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html)
+This handler is used to receive general events regarding the client, such as when the game opens and closes. This also handles all window events.
+[Source](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/client/events/GameEventHandler.java)
+* [InputEventHandler](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/InputEventHandler.html)
+This handler is used to receive general events regarding client input, such as when the cursor is moved. This is not, however, how to bind a key. For information on Input handling, visit the [[Input]] page.
+[Source](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/client/events/InputEventHandler.java)
+* [PlayerEventHandler](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/PlayerEventHandler.html)
+This handler is not yet developed, but it will be used to receive general events regarding the Player.
+[Source](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/client/events/PlayerEventHandler.java)
+
+# Common Event Handlers
+
+Here is a list of handlers that can be used for any application (Including outside the engine!):
+* [SchedulerEventHandler](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scheduler/SchedulerEventHandler.html)
+This handler is used to receive events regarding [[The Scheduler]], such as when a task is executed.
+[Source](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/common/scheduler/SchedulerEventHandler.java)
+* [ScriptEventHandler](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptEventHandler.html)
+This handler is used to receive events regarding [[Scripting]], such as when a script is loaded, or when a script is executed.
+[Source](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/common/scripts/ScriptEventHandler.java)
+* [WorldEventHandler](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/world/WorldEventHandler.html)
+This handler is not yet developed, but will be used to receive general World events, such as entities spawning in.
+[Source](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/common/world/WorldEventHandler.java)
+
+# Implementing Event Handlers
+
+### In Java
+
+### In Python
+
+# Structure
