@@ -21,7 +21,7 @@ Example: [PythonScriptManager.java](https://github.com/EpicTaco/WrathEngine/blob
 
 ### The parentObject variable
 
-It is important that scripts have a way of accessing the current java game instance. In order to do this, a global variable named 'parentObject' is set to the object that extends the [Game Class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html) in the script's global environment. An example of setting up this variable in Python is available in the [initscript example](https://github.com/EpicTaco/WrathEngine/blob/master/assets/initscript.py). Do note that the 'parentObject' variable **MUST** be a subclass of the [Game Class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html).
+It is important that scripts have a way of accessing the current java game instance. In order to do this, a global variable named 'parentObject' is set to the object that extends the [Game Class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html) in the script's global environment. An example of setting up this variable in Python is available in the [initscript example](https://github.com/EpicTaco/WrathEngine/blob/master/assets/initscript.py). Do note that the 'parentObject' variable **MUST** be a subclass of the [Game Class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html). If any script in the 'etc/scripts' or 'etc/scripts/autoexec' folders is loaded then the 'parentObject' variable should already be set.
 
 Examples:
 * [initscript.py, Line 56](https://github.com/EpicTaco/WrathEngine/blob/master/assets/initscript.py#L56)
