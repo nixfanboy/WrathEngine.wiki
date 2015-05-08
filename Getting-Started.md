@@ -12,11 +12,7 @@
 
 # Setting up the Environment
 
-1. Download the [Core Engine](http://epictaco.github.io/WrathEngine/WrathEngine-redist.zip).
-
-2. Download required libraries. There is only 1 required library not included in the Core Engine, [Jython](http://search.maven.org/remotecontent?filepath=org/python/jython-standalone/2.7.0/jython-standalone-2.7.0.jar). Place the 'jython-standalone-2.7.0.jar' in the 'lib' folder of the engine.
-
-3. The Engine is ready to run!
+All you need to do is download the [Core Engine](http://epictaco.github.io/WrathEngine/WrathEngine-redist.zip)! The engine is ready to run/be developed off of!
 
 # Picking a language
 
