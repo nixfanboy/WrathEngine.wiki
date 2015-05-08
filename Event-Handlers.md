@@ -39,6 +39,15 @@ Implementing event handlers is quite easy. The first step would be to make an ob
 
 ### In Java
 
+For this example, we will be using the [GameEventHandler](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html)([Source](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/client/events/GameEventHandler.java))
+
+In Java, you must simply implement the Event Handler interface into your class, as demonstrated below:
+> public class MyClass implements GameEventHandler
+
+Next, implement all of the methods defined in the interface. They do not *need* to do anything, but they **must** be present. This is demonstrated in the [CustomGame.java](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/test/client/CustomGame.java) file. As you can see in the file, the class is made to respond to the [onGameClose()](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html#onGameClose--), [onGameOpen()](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html#onGameOpen--) and [onWindowOpen()](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html#onWindowOpen--) events, but does not respond to the [onResolutionChange(int, int, int, int)](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html#onResolutionChange-int-int-int-int-) and [onTick()](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html#onTick--) events. This is perfectly acceptable!
+
+After your Event-handling class is written, we must now add an instance of it to the appropriate list of handlers so your handler can receive events from the engine! For all [Client Event Handlers](https://github.com/EpicTaco/WrathEngine/wiki/Event-Handlers#client-event-handlers), this method can be found in the [Game Event Manager](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.EventManager.html), accessible using the [getEventManager() method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html#getEventManager--) from [[The Game Class]].
+
 ### In Python
 
 # Structure
