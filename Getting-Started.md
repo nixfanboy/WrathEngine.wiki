@@ -40,6 +40,8 @@ For any kind of Java programming, I would *personally* recommend the [Netbeans I
 
 ### Java for Game Development
 
+This portion of the wiki is currently being written. In the meantime, you can attempt to follow the images [here](https://docs.google.com/document/d/1TktaWjRIQJtrZG_urWBqKtt-ZTOreZba0Gpe-lBEwMQ/edit?usp=sharing) on how to start making games with this engine.
+
 ### Java for Modding
 
 # Using Python
