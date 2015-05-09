@@ -30,6 +30,14 @@ If you decide to use Python, refer to the [Using Python](https://github.com/Epic
 
 # Using Java
 
+If you already have the JDK installed (**MUST BE 1.8 OR LATER**) and the [Core Engine](http://epictaco.github.io/WrathEngine/WrathEngine-redist.zip) downloaded then you have already completed the bare-bones setup. If you are a more experienced developer then you may move on to [the next section](https://github.com/EpicTaco/WrathEngine/wiki/Getting-Started#java-for-game-development) after adding the 'WrathEngine.jar' to your program's build path.
+
+If you DO require more detailed instructions then continue reading this section.
+
+First, if you haven't yet, you must download and install the [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Pick the option appropriate to your system and run the executable file.
+
+For any kind of Java programming, I would *personally* recommend the [Netbeans IDE](https://netbeans.org/downloads/index.html)(Literally any of the options will work equally well). If you are scoffing at my personal choices or want to know WHY?!?!, there is an explanation on the [project's webpage](http://epictaco.github.io/WrathEngine) in the "About the Developer" section.
+
 ### Java for Game Development
 
 ### Java for Modding
