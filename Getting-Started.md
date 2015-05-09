@@ -44,6 +44,8 @@ This portion of the wiki is currently being written. In the meantime, you can at
 
 ### Java for Modding
 
+After you have finished setting up the development environment, visit the [[Java Plugins]] page.
+
 # Using Python
 
 ### Python for Game Development
