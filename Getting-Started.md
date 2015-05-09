@@ -42,6 +42,8 @@ For any kind of Java programming, I would *personally* recommend the [Netbeans I
 
 Note: This tutorial is based around the NetBeans IDE. If you wish to create your own tutorial for another IDE, please do so and contact me via [Steam](http://steamcommunity.com/id/xEpicTaco).
 
+**Also, anything BOLD is instruction specific to this engine and not only for beginners. EVERYONE should read the steps starting with a bold word or phrase!**
+
 1. In NetBeans, click on the 'File' tab and Select 'New Project...' [as shown](http://puu.sh/hGDUL/fb261cf0f3.png).
 2. From the Categories area, select 'Java' and choose the 'Java Application' option from the Projects area [as shown](http://puu.sh/hGDVC/125fd45b78.png).
 3. Name your project (this can be anything, with a few character exceptions built into the IDE), [as shown here](http://puu.sh/hGDWw/096e5e099d.png).
@@ -49,6 +51,13 @@ Note: This tutorial is based around the NetBeans IDE. If you wish to create your
 5. Then create your Java Package that will contain all of your game's programming, [as shown here](http://puu.sh/hGDXV/2529e5a42d.png) [and here](http://puu.sh/hGE0J/c2d9f6869a.png). Note that you can (and should!) change the package name to fit you and your project.
 6. Next, create your 'Game class'. This can be named anything! You create new Classes by Right-clicking the project, hovering over 'New...' and selecting 'Java Class' (similar to how you created the package). The dialogue is shown [here](http://puu.sh/hGE1Y/29bde52394.png).
 7. **There are three requirements for your custom game class.** First, it must extend the Game class and have the game's information filled in in the constructor (using the 'super' keyword). Second, it must implement the EntryObject interface and must Override the [init(String[]) function](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/JavaEntryObject.html#init-java.lang.String:A-). Third, there must be one constructor with NO ARGUMENTS. This is the constructor that is to be called by the loader. You may have multiple constructors (with arguments) if you like, but one with no arguments must be present. The final product should look similar to [this](http://puu.sh/hGEi7/e3c4f36873.png). Also note that you should **NEVER** call either [start() function](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html#start--) from the constructor, as it should be called from the [init(String[]) function](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/JavaEntryObject.html#init-java.lang.String:A-), as it was shown in the example.
+8. Once you are done programming the first edition of your game, click the 'Clean and Build Project' button on the top taskbar. It is located right next to the 'Run' button and is represented by a picture of a hammer and a broom.
+9. **Next, go to where your project is [as shown here](http://puu.sh/hGEm1/3d0ad5f5ff.png) and [locate the 'dist' folder](http://puu.sh/hGEpy/66ac08e745.png).** In there should be a JAR file named whatever you named your project in NetBeans. Right click the JAR file and select 'Cut' from [the menu](http://puu.sh/hGEqV/e64fd4ac59.png).
+10. **Navigate to your Core Engine download and enter [the assets folder](http://puu.sh/hGGNR/336f30d29e.png)**. In there, paste your game's JAR file. The folder should now look similar to [this]. After is has been pasted, [rename the jar file](http://puu.sh/hGGQX/463aa530a0.png) to ['game'](http://puu.sh/hGGRY/945c25340d.png).
+11. **Next, open the [file named 'init'](http://puu.sh/hGGSB/a7abb6fafd.png) [with Notepad](http://puu.sh/hGGTa/9eea9d6bd0.png).** Change the only line in it [from 'Python'](http://puu.sh/hGGTB/e43b5a6e23.png) to the name of your package plus the name of your Game class (excluding the .Java), [as shown here](http://puu.sh/hGGV5/c7c4a7aee8.png).
+12. Finally, go to the Core Engine and [run the RunWindows file](http://puu.sh/hGGW2/215c7cb2ad.png). Your game is now running!
+
+Note: If the game is fullscreen and you have no keys bound, press Alt+F4 to force exit the game. If that does not work, try Alt+Tab and right-clicking on the engine in the Taskbar, and selecting 'Close Window'.
 
 ### Java for Modding
 
