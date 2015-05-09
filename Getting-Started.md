@@ -48,6 +48,10 @@ After you have finished setting up the development environment, visit the [[Java
 
 # Using Python
 
+Python has a very simple setup process. All that is required is that the [Core Engine](http://epictaco.github.io/WrathEngine/WrathEngine-redist.zip) is downloaded. Even the Python software isn't required or used in this process. Simply pick your favorite text editor, write a Python script and drop it into the 'etc/scripts/autoexec' folder.
+
+For more information on using Python with this engine, refer to the [[Python Scripting]] page.
+
 ### Python for Game Development
 
 ### Python for Modding
