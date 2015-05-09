@@ -40,7 +40,11 @@ For any kind of Java programming, I would *personally* recommend the [Netbeans I
 
 ### Java for Game Development
 
-This portion of the wiki is currently being written. In the meantime, you can attempt to follow the images [here](https://docs.google.com/document/d/1TktaWjRIQJtrZG_urWBqKtt-ZTOreZba0Gpe-lBEwMQ/edit?usp=sharing) on how to start making games with this engine.
+Note: This tutorial is based around the NetBeans IDE. If you wish to create your own tutorial for another IDE, please do so and contact me via [Steam](http://steamcommunity.com/id/xEpicTaco).
+
+1. In NetBeans, click on the 'File' tab and Select 'New Project...' [as shown](http://puu.sh/hGDUL/fb261cf0f3.png).
+2. From the Categories area, select 'Java' and choose the 'Java Application' option from the Projects area [as shown](http://puu.sh/hGDVC/125fd45b78.png).
+
 
 ### Java for Modding
 
