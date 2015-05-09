@@ -1,3 +1,5 @@
 # Use
 
 The ClientUtils.java class ([Source](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/client/ClientUtils.java), [JavaDocs](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/ClientUtils.html)) is used to perform certain functions for the Client. It is a general static library that can only be used by game clients. It's primary function is to [load images](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/ClientUtils.html#loadImageFromFile-java.io.File-) and [convert images](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/ClientUtils.html#get2DTexture-java.awt.image.BufferedImage-) to OpenGL format.
+
+The ClientUtils class is also capable of generating shader programs with the [loadShaderProgram(File, File) method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/ClientUtils.html#loadShaderProgram-java.io.File-java.io.File-).
