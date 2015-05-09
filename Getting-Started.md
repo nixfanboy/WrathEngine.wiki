@@ -44,7 +44,11 @@ Note: This tutorial is based around the NetBeans IDE. If you wish to create your
 
 1. In NetBeans, click on the 'File' tab and Select 'New Project...' [as shown](http://puu.sh/hGDUL/fb261cf0f3.png).
 2. From the Categories area, select 'Java' and choose the 'Java Application' option from the Projects area [as shown](http://puu.sh/hGDVC/125fd45b78.png).
-
+3. Name your project (this can be anything, with a few character exceptions built into the IDE), [as shown here](http://puu.sh/hGDWw/096e5e099d.png).
+4. Next, add the 'WrathEngine.jar' file from the [Core Engine](http://epictaco.github.io/WrathEngine/WrathEngine-redist.zip) as a library, [as shown here](http://puu.sh/hHinp/e31df506e4.png) [and here](http://puu.sh/hGE7j/1bfd82ec1f.png).
+5. Then create your Java Package that will contain all of your game's programming, [as shown here](http://puu.sh/hGDXV/2529e5a42d.png) [and here](http://puu.sh/hGE0J/c2d9f6869a.png). Note that you can (and should!) change the package name to fit you and your project.
+6. Next, create your 'Game class'. This can be named anything! You create new Classes by Right-clicking the project, hovering over 'New...' and selecting 'Java Class' (similar to how you created the package). The dialogue is shown [here](http://puu.sh/hGE1Y/29bde52394.png).
+7. **There are three requirements for your custom game class.** First, it must extend the Game class and have the game's information filled in in the constructor (using the 'super' keyword). Second, it must implement the EntryObject interface and must Override the [init(String[]) function](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/JavaEntryObject.html#init-java.lang.String:A-). Third, there must be one constructor with NO ARGUMENTS. This is the constructor that is to be called by the loader. You may have multiple constructors (with arguments) if you like, but one with no arguments must be present. The final product should look similar to [this](http://puu.sh/hGEi7/e3c4f36873.png).
 
 ### Java for Modding
 
