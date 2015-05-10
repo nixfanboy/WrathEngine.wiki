@@ -41,10 +41,16 @@ This describes when a key that was pressed/being held down was released by the u
 
 Binding keys is a very simple process, once you know what you are doing.
 
-First off, all key operations are handled through the [InputManager class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html). The game's InputManager can be obtained using the [getInputManager() method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html#getInputManager--) in the [Game class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html).
+First off, all key operations are handled through the [InputManager class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html). The game's InputManager can be obtained using the [getInputManager() method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html#getInputManager--) in the [Game class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html). Also, all key bindings and key binding operations should be managed in your [GameEventHandler](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html)'s [onGameOpen() function](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html#onGameOpen--).
 
 The most basic way to bind keys is by using the [bindKey(int, int, KeyAction, Runnable) method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#bindKey-int-int-wrath.client.input.KeyAction-java.lang.Runnable-), though this is certainly not the *best* way. An example of this method is as follows:
 > game.getInputManager().bindKey(Key.KEY_ESCAPE, Key.MOD_NONE, KeyAction.KEY_PRESS, () -> {stop();});
+
+This example would bind the ESCAPE key (with no modifiers) to stop the game when *pressed*.
+
+A better way to setup your game's input is by first using the [InputManager.addSavedFunction(String, Runnable) method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#addSavedFunction-java.lang.String-java.lang.Runnable-) method to give your key-binding actions a name, then binding them using the [bindKey(int, int, KeyAction, String) method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#bindKey-int-int-wrath.client.input.KeyAction-java.lang.String-), the String representing the name you gave to your function. This is the better way to bind keys because **using saved functions is the only way to save keybinds**.
+
+Example: [CustomGame.java, Line 76](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/test/client/CustomGame.java#L76)
 
 # Default Key Bindings
 
