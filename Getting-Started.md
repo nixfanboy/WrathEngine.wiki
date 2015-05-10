@@ -73,6 +73,6 @@ For more information on using Python with this engine, refer to the [[Python Scr
 
 First, you must make or find an extension of the [ScriptManager class](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html) that corresponds to the scripting language you are attempting to use. In order to register correctly with the Java environment, the extension must be a .JAR. After the ScriptManager is loaded, it should automatically read, compile and execute all scripts in the '/etc/scripts/autoexec' (or otherwise user-configured) directory!
 
-Note: While programming your custom script manager, do your very best to set a global variable named 'parentObject' to the object that extends the [Game class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html).
+Note: While programming your custom script manager, do your very best to set a global variable named 'parentObject' assigned to the object that extends the [Game class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html) in the scripting language's environment.
 
 Example: [PythonScriptManager.java](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/common/scripts/PythonScriptManager.java)
