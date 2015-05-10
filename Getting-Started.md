@@ -6,8 +6,6 @@
 * [--->Java for Game Development](https://github.com/EpicTaco/WrathEngine/wiki/Getting-Started#java-for-game-development)
 * [--->Java for Modding](https://github.com/EpicTaco/WrathEngine/wiki/Getting-Started#java-for-modding)
 * [Using Python](https://github.com/EpicTaco/WrathEngine/wiki/Getting-Started#using-python)
-* [--->Python for Game Development](https://github.com/EpicTaco/WrathEngine/wiki/Getting-Started#python-for-game-development)
-* [--->Python for Modding](https://github.com/EpicTaco/WrathEngine/wiki/Getting-Started#python-for-modding)
 * [Using another scripting language](https://github.com/EpicTaco/WrathEngine/wiki/Getting-Started#using-another-scripting-language)
 
 # Setting up the Environment
@@ -69,10 +67,8 @@ Python has a very simple setup process. All that is required is that the [Core E
 
 For more information on using Python with this engine, refer to the [[Python Scripting]] page.
 
-### Python for Game Development
-
-### Python for Modding
-
 # Using another scripting language
 
 **WARNING:** While I do encourage modification and addition to my engine, I can do very little in this area as far as support goes. I will help you with anything involving the engine's code, anything included with the engine or answer questions on the structure of the engine because that is what my knowledge is limited to. I have not worked with any other scripting languages in the Java environment and will not attempt to do so until the engine becomes more developed. As I said, I may not be able to help you, but [Google](http://www.google.com) certainly can! You must know what you are doing in both the Java and your scripting language's environment to be able to do this!
+
+First, you must make or find an extension of the ScriptManager class that corresponds to the scripting language you are attempting to use. In order to register correctly with the Java environment, the extension must be a .JAR. After the ScriptManager is loaded, it should automatically read, compile and execute all scripts in the '/etc/scripts/autoexec' (or otherwise user-configured) directory!
