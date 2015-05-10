@@ -28,7 +28,14 @@ Key modifiers occur when additional 'functional' keys are being held down while 
 
 # Key Actions
 
-Key Actions are described in an enum in the wrath.client.input package under the [KeyAction class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/KeyAction.html).
+Key Actions are described in an enum in the wrath.client.input package under the [KeyAction class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/KeyAction.html). There are only three entries.
+
+* KEY_HOLD_DOWN
+This describes when a key is actively being held down by the user.
+* KEY_PRESS
+This describes when a key was pressed down by the user.
+* KEY_RELEASE
+This describes when a key that was pressed/being held down was released by the user.
 
 # Binding Keys
 
