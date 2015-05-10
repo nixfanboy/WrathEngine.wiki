@@ -53,6 +53,9 @@ Examples:
 Scripting is very easy to add to your game. All you need to do is simply create a new instance of a [ScriptManager](http://epictaco.github.io/WrathEngine/javadoc/wrath/common/scripts/ScriptManager.html) in your program. Make sure the parentObject argument is a subclass of the Game class! For example:
 > PythonScriptManager manager = new PythonScriptManager(myGame);
 
+Also make sure to call the [setPythonScriptManager(PythonScriptManager) method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/ExternalPluginManager.html#setPythonScriptManager-wrath.common.scripts.PythonScriptManager-) with the new script manager in order to allow other plugins to load scripts. For example:
+> ExternalPluginManager.setPythonScriptManager(manager);
+
 The benefits of allowing scripting is the following:
 * More mod-able game
 * More versatile game
