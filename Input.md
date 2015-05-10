@@ -59,7 +59,12 @@ The single best way to handle key bindings in your game is by implementing Defau
 Default keys assigned with [addDefaultKeyBinding(int, int, KeyAction, Runnable)](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#addDefaultKeyBinding-int-int-wrath.client.input.KeyAction-java.lang.Runnable-), [addDefaultKeyBinding(int, KeyAction, Runnable)](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#addDefaultKeyBinding-int-wrath.client.input.KeyAction-java.lang.Runnable-) or [addDefaultKeyBinding(int, Runnable)](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#addDefaultKeyBinding-
 int-java.lang.Runnable-) methods can NOT be saved!
 
-To add a default key binding, first add a saved function [as described in the 'Binding Keys' section](https://github.com/EpicTaco/WrathEngine/wiki/Input#binding-keys), then call the [addDefaultKeyBinding(int, int, KeyAction, String) method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#addDefaultKeyBinding-int-int-wrath.client.input.KeyAction-java.lang.String-)
+To add a default key binding, first add a saved function [as described in the 'Binding Keys' section](https://github.com/EpicTaco/WrathEngine/wiki/Input#binding-keys), then call the [addDefaultKeyBinding(int, int, KeyAction, String) method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#addDefaultKeyBinding-int-int-wrath.client.input.KeyAction-java.lang.String-), as shown below:
+>game.getInputManager().addDefaultKeyBinding(Key.KEY_ESCAPE, Key.MOD_NONE, KeyAction.KEY_PRESS, "mysavedfunc");
+
+Examples:
+* [CustomGame.java, Line 76](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/test/client/CustomGame.java#L76)
+* [inputhandler.py](https://github.com/EpicTaco/WrathEngine/blob/master/etc/scripts/autoexec/inputhandler.py) with [initscript.py, Line 32](https://github.com/EpicTaco/WrathEngine/blob/master/assets/initscript.py#L32)
 
 ### Engine Default Keys
 
