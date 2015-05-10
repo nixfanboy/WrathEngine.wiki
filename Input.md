@@ -9,6 +9,18 @@
 
 # The Key Class
 
+The [Key Class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/Key.html) is a class filled with constants representing keys on the keyboard, mouse and joystick. The Key class also contains constants that also represents different types of cursors, as well as constants representing key modifiers.
+
+Constants representing Keyboard keys will be denoted with KEY_, 
+
+Constants representing Mouse keys will be denoted with MOUSE_, 
+
+Constants representing Joystick keys will be denoted with JOYSTICK_, 
+
+Constants representing Cursors keys will be denoted with CURSOR_,
+
+Constants representing Key Modifiers keys will be denoted with MOD. 
+ 
 # Key Actions
 
 # Binding Keys
