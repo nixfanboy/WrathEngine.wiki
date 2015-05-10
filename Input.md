@@ -68,6 +68,8 @@ Examples:
 
 ### Engine Default Keys
 
-A chart of the engine's default key bindings and their function can be found in the [DefaultKeyBindings.txt](https://github.com/EpicTaco/WrathEngine/blob/master/src/DefaultKeyBindings.txt) file in the default package. These keys can NOT be saved and can be added to a game by called the [bindDefaultEngineKeys() function](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#bindDefaultEngineKeys--) from the [InputHandler class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html) in the [onGameOpen() function](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html#onGameClose--) from your [GameEventHandler](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html).
+A chart of the engine's default key bindings and their function can be found in the [DefaultKeyBindings.txt](https://github.com/EpicTaco/WrathEngine/blob/master/src/DefaultKeyBindings.txt) file in the default package. These keys can NOT be saved and can be added to a game by called the [bindDefaultEngineKeys() method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#bindDefaultEngineKeys--) from the [InputHandler class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html) in the [onGameOpen() method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html#onGameClose--) from your [GameEventHandler](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/events/GameEventHandler.html).
 
 # Saving Keys
+
+Keys that are savable are saved automatically when the game closes, or can be saved with the [saveKeys() method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#saveKeys--) in the [InputManager class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html).
