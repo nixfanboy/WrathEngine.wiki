@@ -39,6 +39,12 @@ This describes when a key that was pressed/being held down was released by the u
 
 # Binding Keys
 
+Binding keys is a very simple process, once you know what you are doing.
+
+First off, all key operations are handled through the [InputManager class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html). The game's InputManager can be obtained using the [getInputManager() method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html#getInputManager--) in the [Game class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html).
+
+The most basic way to bind keys is by using the [bindKey(int, int, KeyAction, Runnable) method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#bindKey-int-int-wrath.client.input.KeyAction-java.lang.Runnable-), though this is certainly not the *best* way.
+
 # Default Key Bindings
 
 ### Engine Default Keys
