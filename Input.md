@@ -56,7 +56,10 @@ Example: [CustomGame.java, Line 76](https://github.com/EpicTaco/WrathEngine/blob
 
 The single best way to handle key bindings in your game is by implementing Default Keys. If the key-binds file cannot be found/read, the engine will assign all key bindings to the game developer-set defaults. Note that this means that ll the default keys will be assigned on first launch and saved as such unless modified by another developer or the player.
 
-Default keys assigned with [addDefaultKeyBinding(int, int, KeyAction, Runnable)](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#addDefaultKeyBinding-int-int-wrath.client.input.KeyAction-java.lang.Runnable-), [addDefaultKeyBinding(int, KeyAction, Runnable)](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#addDefaultKeyBinding-int-wrath.client.input.KeyAction-java.lang.Runnable-) or [addDefaultKeyBinding(int, Runnable)](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#addDefaultKeyBinding-int-java.lang.Runnable-) methods can NOT be saved!
+Default keys assigned with [addDefaultKeyBinding(int, int, KeyAction, Runnable)](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#addDefaultKeyBinding-int-int-wrath.client.input.KeyAction-java.lang.Runnable-), [addDefaultKeyBinding(int, KeyAction, Runnable)](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#addDefaultKeyBinding-int-wrath.client.input.KeyAction-java.lang.Runnable-) or [addDefaultKeyBinding(int, Runnable)](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#addDefaultKeyBinding-
+int-java.lang.Runnable-) methods can NOT be saved!
+
+To add a default key binding, first add a saved function [as described in the 'Binding Keys' section](https://github.com/EpicTaco/WrathEngine/wiki/Input#binding-keys), then call the [addDefaultKeyBinding(int, int, KeyAction, String) method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#addDefaultKeyBinding-int-int-wrath.client.input.KeyAction-java.lang.String-)
 
 ### Engine Default Keys
 
