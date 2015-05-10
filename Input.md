@@ -1,6 +1,7 @@
 # Table of Contents
 
 * [The Key Class](https://github.com/EpicTaco/WrathEngine/wiki/Input#the-key-class)
+* [Key Modifiers](https://github.com/EpicTaco/WrathEngine/wiki/Input#key-modifiers)
 * [Key Actions](https://github.com/EpicTaco/WrathEngine/wiki/Input#key-actions)
 * [Binding Keys](https://github.com/EpicTaco/WrathEngine/wiki/Input#binding-keys)
 * [Default Key Bindings](https://github.com/EpicTaco/WrathEngine/wiki/Input#default-key-bindings)
@@ -19,8 +20,10 @@ Constants representing Joystick keys will be denoted with JOYSTICK_,
 
 Constants representing Cursors keys will be denoted with CURSOR_,
 
-Constants representing Key Modifiers keys will be denoted with MOD. 
+Constants representing Key Modifiers keys will be denoted with MOD_. 
  
+# Key Modifiers
+
 # Key Actions
 
 # Binding Keys
