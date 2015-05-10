@@ -24,7 +24,11 @@ Constants representing Key Modifiers keys will be denoted with MOD_.
  
 # Key Modifiers
 
+Key modifiers occur when additional 'functional' keys are being held down while a key is being pressed, released or held down. For example, the key modifiers for Ctrl+Alt+Delete would be [Key.MOD_CTRL](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/Key.html#MOD_CTRL) + [Key.MOD_ALT](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/Key.html#MOD_ALT).
+
 # Key Actions
+
+Key Actions are described in an enum in the wrath.client.input package under the [KeyAction class](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/KeyAction.html).
 
 # Binding Keys
 
