@@ -50,8 +50,6 @@ This example would bind the ESCAPE key (with no modifiers) to stop the game when
 
 A better way to setup your game's input is by first using the [InputManager.addSavedFunction(String, Runnable) method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#addSavedFunction-java.lang.String-java.lang.Runnable-) method to give your key-binding actions a name, then binding them using the [bindKey(int, int, KeyAction, String) method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#bindKey-int-int-wrath.client.input.KeyAction-java.lang.String-), the String representing the name you gave to your function. This is the better way to bind keys because **using saved functions is the only way to save keybinds**.
 
-Example: [CustomGame.java, Line 76](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/test/client/CustomGame.java#L76)
-
 # Default Key Bindings
 
 The single best way to handle key bindings in your game is by implementing Default Keys. If the key-binds file cannot be found/read, the engine will assign all key bindings to the game developer-set defaults. Note that this means that ll the default keys will be assigned on first launch and saved as such unless modified by another developer or the player.
@@ -61,10 +59,6 @@ int-java.lang.Runnable-) methods can NOT be saved!
 
 To add a default key binding, first add a saved function [as described in the 'Binding Keys' section](https://github.com/EpicTaco/WrathEngine/wiki/Input#binding-keys), then call the [addDefaultKeyBinding(int, int, KeyAction, String) method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/input/InputManager.html#addDefaultKeyBinding-int-int-wrath.client.input.KeyAction-java.lang.String-), as shown below:
 >game.getInputManager().addDefaultKeyBinding(Key.KEY_ESCAPE, Key.MOD_NONE, KeyAction.KEY_PRESS, "mysavedfunc");
-
-Examples:
-* [CustomGame.java, Line 76](https://github.com/EpicTaco/WrathEngine/blob/master/src/wrath/test/client/CustomGame.java#L76)
-* [inputhandler.py](https://github.com/EpicTaco/WrathEngine/blob/master/etc/scripts/autoexec/inputhandler.py) with [initscript.py, Line 32](https://github.com/EpicTaco/WrathEngine/blob/master/assets/initscript.py#L32)
 
 ### Engine Default Keys
 
