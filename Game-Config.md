@@ -1,14 +1,14 @@
-This page features a class not included with the engine, but instead in the [WrathUtils Library](http://www.github.com/epictaco/wrathutils)(JavaDocs can be found [here](http://epictaco.github.io/WrathUtils)).
+This page features a class not included with the engine, but instead in the [WrathUtils Library](http://www.github.com/nixfanboy/wrathutils)(JavaDocs can be found [here](http://nixfanboy.github.io/WrathUtils)).
 
 # Table of Contents
 
-* [About the Config class](https://github.com/EpicTaco/WrathEngine/wiki/Game-Config#about-the-config-class)
-* [File Format](https://github.com/EpicTaco/WrathEngine/wiki/Game-Config#file-format)
-* [Config Options and Defaults](https://github.com/EpicTaco/WrathEngine/wiki/Game-Config#config-options-and-defaults)
+* [About the Config class](https://github.com/nixfanboy/WrathEngine/wiki/Game-Config#about-the-config-class)
+* [File Format](https://github.com/nixfanboy/WrathEngine/wiki/Game-Config#file-format)
+* [Config Options and Defaults](https://github.com/nixfanboy/WrathEngine/wiki/Game-Config#config-options-and-defaults)
 
 # About the Config class
 
-The [Config](http://epictaco.github.io/WrathUtils/javadoc/wrath/util/Config.html) class is a class featured in the [WrathUtils Library](http://www.github.com/epictaco/wrathutils) that can read and write .cfg files in the 'etc/configs' directory. The built-in Config object can be obtained by calling the [getConfig() method](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html#getConfig--) in the [Game](http://epictaco.github.io/WrathEngine/javadoc/wrath/client/Game.html) class. The class is very easy to use and is explained thoroughly in the [JavaDocs](http://epictaco.github.io/WrathUtils/javadoc/wrath/util/Config.html).
+The [Config](http://nixfanboy.github.io/WrathUtils/javadoc/wrath/util/Config.html) class is a class featured in the [WrathUtils Library](http://www.github.com/nixfanboy/wrathutils) that can read and write .cfg files in the 'etc/configs' directory. The built-in Config object can be obtained by calling the [getConfig() method](http://nixfanboy.github.io/WrathEngine/javadoc/wrath/client/Game.html#getConfig--) in the [Game](http://nixfanboy.github.io/WrathEngine/javadoc/wrath/client/Game.html) class. The class is very easy to use and is explained thoroughly in the [JavaDocs](http://nixfanboy.github.io/WrathUtils/javadoc/wrath/util/Config.html).
 
 # File Format
 
@@ -18,7 +18,7 @@ Comments can be denoted with a simple '#' at the beginning of the line you wish 
 
 # Config Options and Defaults
 
-All of the config options packaged with the default engine can be located in the [ConfigExplained.txt](https://github.com/EpicTaco/WrathEngine/blob/master/src/ConfigExplained.txt) file in the default package of the source code.
+All of the config options packaged with the default engine can be located in the [ConfigExplained.txt](https://github.com/nixfanboy/WrathEngine/blob/master/src/ConfigExplained.txt) file in the default package of the source code.
 
 Default values are listed below for convenience:
 
