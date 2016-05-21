@@ -1,4 +1,4 @@
-**Welcome to the Wrath Engine wiki! For JavaDocs or information about me (the developer), visit [this site](http://epictaco.github.io/WrathEngine).**
+**Welcome to the Wrath Engine wiki! For JavaDocs or information about me (the developer), visit [this site](http://nixfanboy.github.io/WrathEngine).**
 
 # Information on Wrath Engine
 
